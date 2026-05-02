@@ -1,0 +1,56 @@
+HOST: Welcome back to the podcast. Today we're talking about trustworthy AI and why it matters now more than ever.
+GUEST: Thanks for having me. Trustworthy AI is the idea that artificial intelligence systems should be reliable, fair, transparent, safe, and accountable.
+HOST: That sounds simple in theory, but I imagine it gets complicated in practice.
+GUEST: It does. For example, a model may perform well overall but still produce biased outcomes for specific groups of people.
+HOST: So when we say fairness, we mean reducing that kind of bias?
+GUEST: Exactly. Fairness means designing and testing systems so they do not systematically disadvantage people based on attributes like gender, race, age, or socioeconomic background.
+HOST: And that has become a major issue in hiring, lending, healthcare, and criminal justice.
+GUEST: Yes. In all of those areas, an AI system can affect real lives. That is why fairness cannot be treated as an optional feature.
+HOST: What about reliability?
+GUEST: Reliability means the system performs consistently under expected conditions. If the same kind of input produces unpredictable outcomes, users will not trust the system.
+HOST: Is reliability mostly a technical issue?
+GUEST: Mostly, but not only. It includes testing, monitoring, evaluation, and making sure the model continues to work after deployment.
+HOST: So trustworthy AI is not just about building the model. It is also about maintaining it.
+GUEST: Absolutely. A model can degrade over time if data changes or if the environment changes.
+HOST: Let’s talk about transparency. People use that word a lot.
+GUEST: Transparency means users should know when AI is being used, what the system is intended to do, and what its limitations are.
+HOST: Does transparency mean every model must be fully explainable?
+GUEST: Not necessarily. Full explainability may not always be possible, but organizations should still provide meaningful information about how decisions are made and what factors matter.
+HOST: That makes sense. People at least deserve disclosure.
+GUEST: Yes, disclosure is key. If someone is interacting with a chatbot or receiving an AI-assisted decision, they should know that.
+HOST: And safety?
+GUEST: Safety refers to preventing harmful outcomes. That includes technical failures, misuse, adversarial attacks, and decisions that could put people at risk.
+HOST: So safety overlaps with security in some cases.
+GUEST: Very much so. A secure system is part of a safe system, especially when models can be manipulated or exploited.
+HOST: Where does accountability come into this?
+GUEST: Accountability means there must be clear responsibility. If an AI system causes harm, there should be governance structures, documentation, and processes for redress.
+HOST: In other words, organizations cannot blame the algorithm and walk away.
+GUEST: Exactly. Humans and institutions remain responsible for the systems they build and deploy.
+HOST: Are there frameworks that help companies do this properly?
+GUEST: Yes. Two well-known examples are the NIST AI Risk Management Framework and the EU AI Act.
+HOST: What is useful about the NIST framework?
+GUEST: It gives organizations a structured way to think about governing, mapping, measuring, and managing AI risks.
+HOST: And the EU AI Act?
+GUEST: The EU AI Act uses a risk-based approach. It places stricter obligations on high-risk AI systems, such as those used in employment, education, and critical services.
+HOST: So regulation is becoming part of the trustworthy AI conversation.
+GUEST: Definitely. For many organizations, trustworthy AI is no longer just an ethical aspiration. It is also becoming a compliance requirement.
+HOST: Can you give a real example of where trustworthy AI failed?
+GUEST: A classic example is biased hiring tools. Some systems learned patterns from historical data and ended up reproducing discrimination instead of correcting it.
+HOST: That shows how historical data can encode old biases.
+GUEST: Yes, and if teams do not test carefully, those biases can scale quickly through automated decisions.
+HOST: What can teams do to reduce those risks?
+GUEST: They can improve data quality, run bias audits, document model limitations, include human oversight, and monitor performance continuously after deployment.
+HOST: Human oversight keeps coming up.
+GUEST: Because it matters. In high-stakes settings, humans should be able to review decisions, override outputs, and intervene when something looks wrong.
+HOST: Is trustworthy AI only relevant to large companies?
+GUEST: Not at all. Startups, public agencies, schools, and nonprofits all need to think about these issues if they use AI in meaningful ways.
+HOST: What is the biggest mistake organizations make?
+GUEST: Treating trustworthy AI as a one-time checklist. It should be an ongoing process that spans design, development, deployment, and monitoring.
+HOST: So the goal is not perfection, but responsible practice.
+GUEST: Exactly. Trustworthy AI is about building systems that deserve trust because they are tested, governed, transparent, and continuously improved.
+HOST: Final question. If someone is just getting started, where should they begin?
+GUEST: Start with a risk assessment. Identify where AI is being used, what harms could result, who could be affected, and what controls are already in place.
+HOST: That is a practical place to start.
+GUEST: It is. Trustworthy AI becomes much easier when organizations make it part of their normal workflow instead of treating it as an afterthought.
+HOST: Great note to end on. Thanks for joining us.
+GUEST: Thanks for having me.
